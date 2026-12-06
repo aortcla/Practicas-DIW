@@ -8,9 +8,128 @@
     <script type="module" src="./js/bootstrap.bundle.min.js"></script>
 </head>
 <body>
-    <header class="container-fluid bg-dark text-white text-center ">
-        <h1>TechFest 2026</h1>
-        <p>TechFest es un evento pensado para la comunidad interesada en la teconología y su desarrollo.</p>
-    </header>
+
+<header class="container-fluid bg-dark text-white text-center p-5">
+  <h1 class="display-1 fw-bold text-warning">TechFest 2025</h1>
+  <p class="lead fst-italic">Innovar, programar y diseñar el futuro</p>
+  <div class="btn-group mt-3">
+    <a href="#presentacion" class="btn btn-outline-light">Festival</a>
+    <a href="#talleres" class="btn btn-outline-light">Talleres</a>
+    <a href="#ponentes" class="btn btn-outline-light">Ponentes</a>
+    <a href="#contacto" class="btn btn-outline-light">Contacto</a>
+  </div>
+</header>
+
+<section class="container-sm bg-light border rounded p-4 my-5" id="presentacion">
+  <h2 class="text-primary fw-bold">¿Qué es TechFest?</h2>
+  <p class="lead">Un festival del Ayuntamiento para jóvenes desarrolladores.</p>
+  <p class="mb-0">Tres días de talleres, charlas y un hackathon sobre programación, innovación y diseño digital.</p>
+</section>
+
+<section class="container-md my-5" id="talleres">
+  <h2 class="fw-light text-center display-5 mb-4">Talleres</h2>
+
+  <div class="alert alert-info">Plazas limitadas: ¡apúntate pronto!</div>
+
+  <div class="row">
+    <div class="col-12 col-sm-6 col-lg-4 mb-3">
+      <div class="bg-primary text-white border border-3 border-dark rounded p-3">
+        <h3 class="h5 fw-bold">HTML y CSS</h3><p class="mb-0">Maquetación desde cero.</p>
+      </div>
+    </div>
+    <div class="col-12 col-sm-6 col-lg-8 mb-3">
+      <div class="bg-success text-white border border-3 border-warning rounded p-5">
+        <h3 class="h5 fw-bold">JavaScript</h3><p class="mb-0">Interactividad en la web.</p>
+      </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-8 mb-3">
+      <div class="bg-warning border border-3 border-danger rounded p-4">
+        <h3 class="h5 fw-bold">Diseño UX</h3><p class="mb-0">Pensar en el usuario.</p>
+      </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4 mb-3">
+      <div class="bg-danger text-white border border-3 border-dark rounded p-3">
+        <h3 class="h5 fw-bold">Ciberseguridad</h3><p class="mb-0">Buenas prácticas.</p>
+      </div>
+    </div>
+  </div>
+
+  <ul class="pagination">
+    <li class="page-item"><a class="page-link" href="#talleres">Previous</a></li>
+    <li class="page-item active"><a class="page-link" href="#talleres">1</a></li>
+    <li class="page-item"><a class="page-link" href="#talleres">2</a></li>
+    <li class="page-item"><a class="page-link" href="#talleres">Next</a></li>
+  </ul>
+
+  <h3 class="h4 fw-bold mt-4">Programa</h3>
+  <div class="table-responsive">
+    <table class="table table-striped table-bordered">
+      <thead class="table-dark"><tr><th>Hora</th><th>Actividad</th><th>Sala</th></tr></thead>
+      <tbody>
+        <tr><td>10:00</td><td>Inauguración</td><td>A</td></tr>
+        <tr class="table-warning"><td>11:00</td><td>HTML y CSS</td><td>B</td></tr>
+        <tr><td>13:00</td><td>JavaScript</td><td>B</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="container-lg my-5" id="ponentes">
+  <h2 class="fw-bold text-center text-primary mb-4">Ponentes</h2>
+  <div class="row">
+    <div class="col-12 col-md-6 col-lg-4 mb-4">
+      <div class="card text-center border-primary">
+        <div class="card-body">
+          <img src="./img/logo.avif" class="rounded-circle mb-3" alt="Laura Gómez" width="120" height="120">
+          <h3 class="card-title h5">Laura Gómez</h3>
+          <p class="text-muted">34 años</p>
+          <p class="card-text">Ingeniera de software, 10 años en startups.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4 mb-4">
+      <div class="card text-center border-success">
+        <div class="card-body">
+          <img src="./img/logo.avif" class="img-thumbnail mb-3" alt="Carlos Ruiz" width="120" height="120">
+          <h3 class="card-title h5">Carlos Ruiz</h3>
+          <p class="text-muted">41 años</p>
+          <p class="card-text">Diseñador UX en proyectos públicos.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-6 col-lg-4 mb-4">
+      <div class="card text-center border-warning">
+        <div class="card-body">
+          <img src="./img/logo.avif" class="rounded mb-3" alt="Marta Soler" width="120" height="120">
+          <h3 class="card-title h5">Marta Soler</h3>
+          <p class="text-muted">29 años</p>
+          <p class="card-text">Investigadora en IA y divulgadora.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container-xl bg-light border rounded p-4 my-5" id="contacto">
+  <h2 class="fw-bold text-center mb-4">Contacto</h2>
+  <div class="row">
+    <div class="col-12 col-md-6">
+      <p>Email: info@techfest.example</p>
+      <p>Teléfono: 958 00 00 00</p>
+      <div class="d-grid">
+        <a class="btn btn-primary btn-lg">Escríbenos</a>
+      </div>
+    </div>
+    <div class="col-12 col-md-6">
+      <div class="alert alert-success"><strong>¡Enviado!</strong> Te responderemos pronto.</div>
+      <div class="alert alert-danger"><strong>Error:</strong> Revisa los datos.</div>
+    </div>
+  </div>
+</section>
+
+<footer class="container-fluid bg-dark text-white text-center p-0 m-0">
+  <p class="m-0 py-3">TechFest 2025 · info@techfest.example · @techfest</p>
+</footer>
+
 </body>
 </html>
